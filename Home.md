@@ -1,4 +1,4 @@
-# Interactive Rosary Devotional 
+# Rosary as a Mobile App and Faith Enriching Tool
 [Applink](http://mezcel.wixsite.com/rosary), [CodeBranches](https://github.com/mezcel/rosary/branches)
 
 ## Sacred Scripture DB / Social Prayer Framework
