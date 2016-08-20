@@ -1,14 +1,14 @@
-# Interactive Rosary Devotional [Applink](http://mezcel.wixsite.com/rosary)
+# Interactive Rosary Devotional [Applink](http://mezcel.wixsite.com/rosary), [CodeBranches](https://github.com/mezcel/rosary/branches)
 
 ## Sacred Scripture DB / Social Prayer Framework
-Lectio Divina Database Server,
-In-App Conference Hosting,
-Interactive Devotional Pamphlet,
-Prayer Bead Simulator
+_Lectio Divina Database Server,_
+_In-App Conference Hosting,_
+_Interactive Devotional Pamphlet,_
+_Prayer Bead Simulator_
 
 ### **Challenge**
 
-How to develop a computer based mobile Rosary application that has features that link biblical text and the Catechism of the Catholic Church.​
+* How to develop a computer based mobile Rosary application that has features that link biblical text and the Catechism of the Catholic Church.​
 
 ### **Solution**
 
