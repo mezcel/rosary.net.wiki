@@ -1,4 +1,5 @@
-# Interactive Rosary Devotional [Applink](http://mezcel.wixsite.com/rosary), [CodeBranches](https://github.com/mezcel/rosary/branches)
+# Interactive Rosary Devotional 
+[Applink](http://mezcel.wixsite.com/rosary), [CodeBranches](https://github.com/mezcel/rosary/branches)
 
 ## Sacred Scripture DB / Social Prayer Framework
 _Lectio Divina Database Server,_
