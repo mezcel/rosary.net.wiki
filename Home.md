@@ -1,5 +1,5 @@
 # Rosary as a Mobile App and Faith Enriching Tool
-[Applink](http://mezcel.wixsite.com/rosary), [CodeBranches](https://github.com/mezcel/rosary/branches)
+[App Webpage](http://mezcel.wixsite.com/rosary), [Code Branches](https://github.com/mezcel/rosary/branches)
 
 ## Sacred Scripture DB / Social Prayer Framework
 _Lectio Divina Database Server,_
@@ -9,7 +9,7 @@ _Prayer Bead Simulator_
 
 ## Git Code Branches
 
-* Client
-* Service
+* Rosary Client
+* WCF Service
 * Client-Service Interface
 * MySql Database
